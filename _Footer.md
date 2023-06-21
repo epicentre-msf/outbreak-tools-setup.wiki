@@ -8,6 +8,6 @@
 </div>
 
 
-[home]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Home.md
-[editing]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Editing.md
-[advanced]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Advanced.md
+[home]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Home
+[editing]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Editing
+[advanced]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Advanced
