@@ -1,0 +1,13 @@
+project:
+  title: "Setup Wiki"
+  render: 
+    - "Home.qmd"
+    - "Dictionary.qmd"
+    - "Choices.qmd"
+    - "Exports.qmd"
+    - "Analysis.qmd"
+    - "Translations.qmd"
+    - "Checkings.qmd"
+    - "Advanced.qmd"
+format: gfm
+
