@@ -1,5 +1,5 @@
 
-<div algin="center">
+<div align="center">
 <p align="center">
 [:house: Home][home]
 [:wrench: Edit][editing]
