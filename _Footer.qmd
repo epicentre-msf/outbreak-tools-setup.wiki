@@ -1,9 +1,9 @@
 
 <div algin="center">
 <p align="center">
-[:house:][home]
-[:wrench:][editing]
-[:mag:][advanced]
+[:house: Home][home]
+[:wrench: Edit][editing]
+[:mag: Advanced][advanced]
 </p>
 </div>
 
