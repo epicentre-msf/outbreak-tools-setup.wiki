@@ -2,9 +2,12 @@
 <div algin="center">
 
 <p align="center">
-[:house:](https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Home)
-[:wrench:](https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Editing)
-[:mag:](https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Advanced)
+[:house:
+Home](https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Home)
+[:wrench:
+Edit](https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Editing)
+[:mag:
+Advanced](https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Advanced)
 </p>
 
 </div>
