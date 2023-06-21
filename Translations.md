@@ -1,2 +1,1 @@
-# Translation worksheet
 

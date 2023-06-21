@@ -1,1 +1,1 @@
-# Test of footer
+Add images here to the important pages

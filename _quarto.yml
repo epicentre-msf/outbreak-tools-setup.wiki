@@ -9,5 +9,11 @@ project:
     - "Translations.qmd"
     - "Checkings.qmd"
     - "Advanced.qmd"
+    - "Checking-Labels.qmd"
+    - "Editing.qmd"
+    - "Examples.qmd"
+    - "Features.qmd"
+    - "Clear.qmd"
+    - "Import.qmd"
 format: gfm
 
