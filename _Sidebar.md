@@ -1,15 +1,13 @@
 # Overview
 
-## [Quick Start][home]
-
-* [examples][examples]
+* [Quick Start][home]
+* [Examples][examples]
 * [Features][features]
 * [Checking for errors][checkings]
 
 # Configurations
 
-## [Editing setup file][editing]
-
+* [Editing setup file][editing]
 * [Dictionary sheet][dictionary]
 * [Choices sheet][choices]
 * [Export sheet][export]
@@ -18,8 +16,7 @@
 
 # Advanced
 
-## [Advance manipulations][advanced]
-
+* [Advance manipulations][advanced]
 * [Clear the setup][clear]
 * [Import another setup][import]
 * [Details on checking labels][checking-labels]
