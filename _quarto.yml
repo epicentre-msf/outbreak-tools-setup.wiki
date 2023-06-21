@@ -15,5 +15,7 @@ project:
     - "Features.qmd"
     - "Clear.qmd"
     - "Import.qmd"
+    - "_Sidebar.qmd"
+    - "_Footer.qmd"
 format: gfm
 

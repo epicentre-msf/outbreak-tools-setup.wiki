@@ -1,42 +1,33 @@
+
 # Overview
 
-* [Quick Start][home]
-* [Examples][examples]
-* [Features][features]
-* [Checking for errors][checkings]
+- [Quick
+  Start](htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Home)
+- [Examples](htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Examples)
+- [Features](htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Features)
+- [Checking
+  errors](htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Checkings)
 
 # Configurations
 
-* [Editing setup file][editing]
-* [Dictionary sheet][dictionary]
-* [Choices sheet][choices]
-* [Export sheet][export]
-* [Analysis sheet][analysis]
-* [Translation sheet][translations]
+- [Editing](htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Editing)
+- [Dictionary](htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Dictionary)
+- [Choices
+  sheet](htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Choices)
+- [Export
+  sheet](htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Export)
+- [Analysis
+  sheet](htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Analysis)
+- [Translation
+  sheet](htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Translations)
 
 # Advanced
 
-* [Advance manipulations][advanced]
-* [Clear the setup][clear]
-* [Import another setup][import]
-* [Details on checking labels][checking-labels]
-
-
-
-
-
-[home]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Home
-[examples]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Examples
-[features]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Features
-[checkings]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Checkings
-[editing]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Editing
-[dictionary]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Dictionary
-[choices]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Choices
-[export]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Export
-[analysis]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Analysis
-[translations]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Translations
-[advanced]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Advanced
-[clear]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Clear
-[import]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Import
-[checking-labels]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Checking-Labels
- 
+- [Advance
+  manipulations](htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Advanced)
+- [Clear the
+  setup](htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Clear)
+- [Import another
+  setup](htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Import)
+- [Details on checking
+  labels](htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Checking-Labels)
