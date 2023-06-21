@@ -25,18 +25,18 @@
 
 
 
-[home]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Home
-[examples]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Examples
-[features]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Features
-[checkings]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Checkings
-[editing]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Editing
-[dictionary]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Dictionary
-[choices]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Choices
-[export]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Export
-[analysis]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Analysis
-[translations]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Translations
-[advanced]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Advanced
-[clear]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Clear
-[import]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Import
-[checking-labels]: htpps://github.com/epicentre-msf/outbreak-tools-setup/wiki/Checking-Labels
+[home]: https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Home
+[examples]: https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Examples
+[features]: https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Features
+[checkings]: https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Checkings
+[editing]: https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Editing
+[dictionary]: https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Dictionary
+[choices]: https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Choices
+[export]: https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Export
+[analysis]: https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Analysis
+[translations]: https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Translations
+[advanced]: https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Advanced
+[clear]: https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Clear
+[import]: https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Import
+[checking-labels]: https://github.com/epicentre-msf/outbreak-tools-setup/wiki/Checking-Labels
  
