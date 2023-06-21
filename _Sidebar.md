@@ -1,5 +1,4 @@
 # Overview
----
 
 ## [Quick Start][home]
 
@@ -8,7 +7,6 @@
 * [Checking for errors][checkings]
 
 # Configurations
----
 
 ## [Editing setup file][editing]
 
@@ -19,7 +17,6 @@
 * [Translation sheet][translations]
 
 # Advanced
----
 
 ## [Advance manipulations][advanced]
 
