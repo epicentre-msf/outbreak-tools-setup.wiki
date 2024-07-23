@@ -3,6 +3,6 @@
 *.DS_Store
 .Rhistory
 .RData
-.Rproj
+*.Rproj
 .quarto
 *.yml
