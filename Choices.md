@@ -1,7 +1,5 @@
 
 
-# Choices sheet
-
 ![](imgs/im-056-choices-sheet.png)
 
 This sheet is used to define the **drop-down menus** to be inserted in

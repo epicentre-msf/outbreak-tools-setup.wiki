@@ -1,7 +1,5 @@
 
 
-# Analysis & Graphs sheet
-
 This sheet contains several tables for defining different types of
 analyses and their corresponding graphs:
 

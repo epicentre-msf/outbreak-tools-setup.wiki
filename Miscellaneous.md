@@ -1,7 +1,5 @@
 
 
-# HOW TO / Miscellaneous
-
 ## Export a subset of geographic columns
 
 The need: you need to create a MoH export with only the admin 3 and 4

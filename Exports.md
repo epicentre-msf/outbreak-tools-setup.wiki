@@ -1,7 +1,5 @@
 
 
-# Exports sheet
-
 ![](imgs/im-088-exports-sheet.png)
 
 It is possible to predefine exports, such as a specific export for a

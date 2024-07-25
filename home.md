@@ -1,8 +1,4 @@
-# Using the setup file
-EpiDs Team
-Invalid Date
 
-# Outbreak Tools solutions
 
 Outbreak Tools is a set of solutions designed to provide a rapid
 response to epidemics. It comprises several packages, divided as

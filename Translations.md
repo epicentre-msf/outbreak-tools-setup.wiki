@@ -1,7 +1,5 @@
 
 
-# Translations sheet
-
 To avoid having different setups for different languages, a
 *Translation* sheet is included. The fields in the various sheets that
 require translation are automatically identified by the “translate as

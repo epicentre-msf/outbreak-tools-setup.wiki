@@ -1,7 +1,5 @@
 
 
-# Setup Options ribbon
-
 A new *‘Setup Options’* menu has been specially created in the top
 ribbon, bringing together all the functions specific to the **set-up
 file**:

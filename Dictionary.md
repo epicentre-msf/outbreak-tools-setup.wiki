@@ -1,7 +1,5 @@
 
 
-# Dictionary sheet
-
 The dictionary is stored in an Excel table divided into several
 sections, which define the different sheets that will be part of the
 Excel linelist produced.
